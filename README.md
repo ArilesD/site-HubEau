@@ -7,11 +7,25 @@ Projet universitaire réalisé en équipe. Cette application propose deux vues :
 
 **Outils :** Python, Flask, SQLite et API REST.
 
-## Aperçu du projet
+## Aperçus du projet
 
-![Sélection du Val-de-Marne puis des réseaux d’eau de Créteil.](docs/presentation.gif)
+### Choisir un département et une commune
 
-L’aperçu montre la carte locale. Le tableau des analyses utilise séparément l’API en ligne.
+Cliquer sur un département pour afficher les communes présentes dans la base locale. Ici, la sélection porte sur le **Val-de-Marne (94)**.
+
+![Carte de France et liste des communes du Val-de-Marne présentes dans la base.](docs/carte-communes.png)
+
+### Retrouver les réseaux d’eau d’une commune
+
+Cliquer sur une commune de la liste pour consulter les réseaux qui la desservent. Cet exemple montre le résultat pour **Créteil**.
+
+![Réseau d’eau desservant Créteil dans la base locale du projet.](docs/reseaux-commune.png)
+
+### Consulter les analyses de l’eau potable
+
+La vue **Tableau** utilise séparément l’API Hub’Eau. Elle présente notamment la date, la commune, le paramètre mesuré, le résultat et la conclusion du prélèvement. Les commandes permettent de trier jusqu’à 50 analyses parmi les 1 000 résultats demandés à l’API.
+
+![Exemple du tableau des analyses d’eau potable renvoyées par l’API Hub’Eau.](docs/tableau-hubeau.jpg)
 
 ## Télécharger et lancer
 
@@ -35,4 +49,4 @@ Le tableau des analyses nécessite une connexion Internet.
 | `model/` | Requêtes SQLite et récupération des données de l’API. |
 | `templates/` et `static/` | Pages HTML, styles et images. |
 
-[Documentation de l’API Hub’Eau](https://hubeau.eaufrance.fr/page/api-qualite-eau-potable) · [Exemple du tableau des analyses](docs/tableau-hubeau.jpg)
+[Documentation de l’API Hub’Eau](https://hubeau.eaufrance.fr/page/api-qualite-eau-potable)

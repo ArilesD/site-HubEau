@@ -7,6 +7,8 @@ Projet universitaire réalisé en équipe. Cette application propose deux vues :
 
 **Outils :** Python, Flask, SQLite et API REST.
 
+[Présentation du projet dans mon portfolio](https://ariles.pages.dev/#fiche-hubeau)
+
 ## Aperçus du projet
 
 ### Choisir un département et une commune
